@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name = "viewport" content = "width=device-width, initial-scale=1">
+        <title>inveTrack</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+        <script src="app.js" defer></script>
+    </head>
+    <body>
+
+        <!-- NAVBAR -->
+         <header class="topbar">
+            <div class="topbar-inner">
+                <img src="\assets\inventrack-icon.png" alt="invenTrack Logo" class="logo">
+                <div class="brand" id="brandName">invenTrack</div>
+                <nav id="navbar" label="Main">
+                    <a href="#dashboard" data-view="dashboard">Dashboard</a>
+                    <a href="#inventory" data-view="inventory">Inventory</a>
+                    <a href="#settings" data-view="settings">Settings</a>
+                    <a href="#about" data-view="about">About</a>
+                    <div class="indicator"></div>
+                </nav>
+            </div>
+         </header>
+
+         <main>
+            <section id="view-dashboard" class="view">
+                <h1>Dashboard</h1>
+                <div class="filters">
+                    <div class="field">
+                        <label for="branchDropDown">Branch</label>
+                        <select name="branchFilter" id="branchFilter">
+                            <option value="all">All</option>
+                            <option value="sanAntonio">San Antonio</option>
+                            <option value="donGalo">Don Galo</option>
+                            <option value="pulangLupa">Pulang Lupa</option>
+                        </select>
+                    </div>
+                
+
+                    <div class="field">
+                        <label for="timeFilter">Timeline</label>
+                        <select name="timelineDropDown" id="timelineDropDown">
+                            <option value="all">All</option>
+                            <option value="range">From/To</option>
+                        </select>
+                    </div>
+
+                    <div class="range" id="rangeinput" hidden>
+                        <div class="field">
+                            <label for="from">From</label>
+                            <input type="date" id="fromDate">
+                        </div>
+                        <div class="field">
+                            <label for="to">To</label>
+                            <input type="date" id="toDate">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="KPI">
+                    <div class="card kpi">
+                        <div class="kpi-label">Total Revenue</div>
+                        <div class="kpi-value" id="kpiRevenue">-</div>
+                        <div class="kpi-sub" id="kpiRevenueSub">&nbsp;</div>
+                    </div>
+
+                    <div class="card kpi">
+                        <div class="kpi-label">Total Cups Sold</div>
+                        <div class="kpi-value" id="kpiTotalCupsSold">-</div>
+                        <div class="kpi-sub" id="kpiTotalCupsSoldSub">&nbsp;</div>
+                    </div>
+
+                    <div class="card kpi">
+                        <div class="kpi-label">Online Orders (Food Panda/Grab Food)</div>
+                        <div class="kpi-value" id="kpiOnlineOrders">-</div>
+                        <div class="kpi-sub" id="kpiOnlineOrdersSub">&nbsp;</div>
+                    </div>
+                </div>
+
+                <div class="charts">
+                    <div class="bigChart">
+                        <h2>Sales Overtime</h2>
+                        <div class="chartBox">
+                            <canvas id="salesChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="smallChart">
+                        <h2>Total Cups Sold</h2>
+                        <div class="chartBox">
+                            <canvas id="cupsoldChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-inventory" class="view" hidden>
+                <h1>Inventory</h1>
+                <div class="filters">
+                    <div class="field">
+                        <label for="inventoryBranch">Branch</label>
+                        <select id="inventoryBranch">
+                            <option value="sanAntonio">San Antonio</option>
+                            <option value="donGalo">Don Galo</option>
+                            <option value="pulangLupa">Pulang Lupa</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="barchart">
+                    <h2>Stocks</h2>
+                    <div class="chartBox">
+                        <canvas id="stockChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="barchart">
+                    <h2>Stock Data</h2>
+                    <div>
+                        <table id="stockTable">
+                        <thead>     
+                            <tr>
+                                <th>Item</th>
+                                <th>Branch</th>
+                                <th class="numAlignment">Stack On Hand</th>
+                                <th>Status</th>
+                                <th class="numAlignment">Add / Remove</th>
+                            </tr>
+                        </thead>
+                            <tbody id="stockBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <section id="view-settings" class="view" hidden>
+                <h1>Settings</h1>
+                <div class="settingsBorder">
+                <h3>Dashboard Charts</h3>
+                <label> 
+                    Sales Overtime
+                    <input type="checkbox" data-chart="salesChart" checked>
+                     
+                </label>
+
+                <label>
+                    Total Cup Sold
+                    <input type="checkbox" data-chart="cupsoldChart" checked>
+                    
+                </label>
+
+                <label>
+                    Top 5 Lowest Stock
+                    <input type="checkbox" data-chart="stockChart" checked>
+                    
+                </label>
+            </div>
+            
+                <label>
+                    Summarized Stock Data
+                    <input type="checkbox" id="stockTable">
+                    
+                </label>
+
+                <h3>Theme</h3>
+                <label>
+                    Dark Mode
+                    <input type="checkbox" id="darkMode">
+                    
+                </label>
+            </section>
+         </main>
+
+    </body>
+</html>

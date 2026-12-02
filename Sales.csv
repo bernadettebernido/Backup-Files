@@ -1,0 +1,741 @@
+Date,Amount,Variety,Quantity,Order Type,Total Sales,Branch
+2026-09-01,75,Mango Graham,2,Grab Food,150,Don Galo
+2026-09-01,65,Mango Plain,2,Walk in,130,Don Galo
+2026-09-01,90,Mango Choco Chips,3,Foodpanda,270,Pulang Lupa
+2026-09-01,75,Mango Oreo,1,Walk in,75,Don Galo
+2026-09-01,90,Mango Royal,1,Walk in,90,Don Galo
+2026-09-01,55,Mango Plain,1,Walk in,55,Don Galo
+2026-09-02,65,Mango Juice,2,Grab Food,130,San Antonio
+2026-09-02,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-09-02,65,Mango Graham,3,Foodpanda,195,Don Galo
+2026-09-02,90,Mango Choco Chips,1,Foodpanda,90,Pulang Lupa
+2026-09-02,65,Mango Oreo,1,Walk in,65,San Antonio
+2026-09-02,65,Mango Oreo,1,Foodpanda,65,San Antonio
+2026-09-02,90,Mango Choco Chips,1,Grab Food,90,San Antonio
+2026-09-03,55,Mango Plain,4,Walk in,220,Pulang Lupa
+2026-09-03,90,Mango Banana,2,Foodpanda,180,Don Galo
+2026-09-03,90,Mango Banana,4,Walk in,360,San Antonio
+2026-09-03,90,Mango Strawberry,2,Walk in,180,Pulang Lupa
+2026-09-03,75,Mango Mix,3,Walk in,225,Pulang Lupa
+2026-09-03,90,Mango Cheesecake,2,Foodpanda,180,Don Galo
+2026-09-03,65,Mango Juice,1,Walk in,65,Don Galo
+2026-09-04,90,Mango Choco Chips,2,Foodpanda,180,San Antonio
+2026-09-04,90,Mango Banana,1,Walk in,90,San Antonio
+2026-09-04,55,Mango Plain,1,Grab Food,55,Don Galo
+2026-09-04,65,Mango Juice,3,Walk in,195,San Antonio
+2026-09-04,75,Mango Mix,1,Foodpanda,75,San Antonio
+2026-09-04,65,Mango Oreo,2,Walk in,130,San Antonio
+2026-09-04,65,Mango Graham,2,Walk in,130,San Antonio
+2026-09-04,90,Mango Cheesecake,4,Walk in,360,Don Galo
+2026-09-04,55,Mango Plain,1,Foodpanda,55,Don Galo
+2026-09-04,65,Mango Juice,3,Walk in,195,Pulang Lupa
+2026-09-05,90,Mango Cheesecake,1,Walk in,90,Don Galo
+2026-09-05,90,Mango Royal,2,Grab Food,180,Don Galo
+2026-09-05,105,Mango Royal,1,Foodpanda,105,Don Galo
+2026-09-05,90,Mango Cheesecake,4,Foodpanda,360,Don Galo
+2026-09-05,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-09-05,90,Mango Choco Chips,2,Grab Food,180,San Antonio
+2026-09-05,75,Mango Oreo,1,Walk in,75,Pulang Lupa
+2026-09-05,90,Mango Choco Chips,4,Grab Food,360,Pulang Lupa
+2026-09-05,65,Mango Oreo,2,Grab Food,130,Pulang Lupa
+2026-09-06,65,Mango Oreo,1,Foodpanda,65,Don Galo
+2026-09-06,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-09-06,65,Mango Plain,3,Grab Food,195,San Antonio
+2026-09-06,90,Mango Royal,2,Walk in,180,San Antonio
+2026-09-06,55,Mango Plain,1,Foodpanda,55,San Antonio
+2026-09-06,65,Mango Mix,1,Foodpanda,65,Pulang Lupa
+2026-09-06,65,Mango Oreo,2,Walk in,130,Don Galo
+2026-09-06,105,Mango Royal,1,Foodpanda,105,Pulang Lupa
+2026-09-06,55,Mango Juice,3,Foodpanda,165,San Antonio
+2026-09-06,75,Mango Oreo,1,Foodpanda,75,Pulang Lupa
+2026-09-07,90,Mango Banana,1,Grab Food,90,Pulang Lupa
+2026-09-07,75,Mango Mix,1,Walk in,75,San Antonio
+2026-09-07,65,Mango Oreo,1,Walk in,65,San Antonio
+2026-09-07,65,Mango Graham,2,Walk in,130,Pulang Lupa
+2026-09-07,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-09-07,90,Mango Banana,2,Foodpanda,180,Pulang Lupa
+2026-09-08,75,Mango Graham,3,Foodpanda,225,San Antonio
+2026-09-08,75,Mango Oreo,3,Foodpanda,225,San Antonio
+2026-09-08,55,Mango Juice,1,Walk in,55,Don Galo
+2026-09-08,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-09-08,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-09-08,65,Mango Graham,1,Walk in,65,San Antonio
+2026-09-09,90,Mango Banana,1,Walk in,90,San Antonio
+2026-09-09,90,Mango Royal,1,Foodpanda,90,Pulang Lupa
+2026-09-09,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-09-09,90,Mango Choco Chips,1,Grab Food,90,San Antonio
+2026-09-09,65,Mango Mix,1,Grab Food,65,San Antonio
+2026-09-09,55,Mango Plain,4,Walk in,220,San Antonio
+2026-09-10,90,Mango Royal,2,Walk in,180,San Antonio
+2026-09-10,55,Mango Juice,2,Foodpanda,110,Pulang Lupa
+2026-09-10,90,Mango Strawberry,2,Grab Food,180,San Antonio
+2026-09-10,65,Mango Graham,1,Grab Food,65,Don Galo
+2026-09-10,65,Mango Plain,3,Foodpanda,195,Don Galo
+2026-09-10,55,Mango Juice,3,Walk in,165,San Antonio
+2026-09-11,55,Mango Plain,1,Foodpanda,55,Pulang Lupa
+2026-09-11,90,Mango Cheesecake,3,Walk in,270,San Antonio
+2026-09-11,65,Mango Oreo,1,Grab Food,65,Don Galo
+2026-09-11,65,Mango Mix,4,Walk in,260,San Antonio
+2026-09-11,65,Mango Mix,1,Walk in,65,Don Galo
+2026-09-11,55,Mango Juice,1,Walk in,55,San Antonio
+2026-09-11,65,Mango Oreo,2,Foodpanda,130,San Antonio
+2026-09-11,90,Mango Banana,1,Walk in,90,Pulang Lupa
+2026-09-11,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-09-11,65,Mango Plain,1,Walk in,65,San Antonio
+2026-09-11,90,Mango Choco Chips,1,Grab Food,90,Pulang Lupa
+2026-09-12,55,Mango Juice,3,Walk in,165,San Antonio
+2026-09-12,90,Mango Strawberry,4,Walk in,360,San Antonio
+2026-09-12,75,Mango Graham,2,Walk in,150,Pulang Lupa
+2026-09-12,90,Mango Strawberry,1,Grab Food,90,Don Galo
+2026-09-12,75,Mango Oreo,2,Grab Food,150,San Antonio
+2026-09-12,65,Mango Juice,1,Grab Food,65,Pulang Lupa
+2026-09-12,55,Mango Juice,2,Walk in,110,San Antonio
+2026-09-12,65,Mango Mix,2,Walk in,130,San Antonio
+2026-09-12,75,Mango Oreo,2,Walk in,150,Pulang Lupa
+2026-09-13,75,Mango Mix,4,Foodpanda,300,San Antonio
+2026-09-13,65,Mango Plain,2,Foodpanda,130,San Antonio
+2026-09-13,90,Mango Royal,2,Walk in,180,San Antonio
+2026-09-13,90,Mango Cheesecake,4,Walk in,360,San Antonio
+2026-09-13,75,Mango Graham,2,Walk in,150,Don Galo
+2026-09-13,55,Mango Juice,4,Walk in,220,San Antonio
+2026-09-13,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-09-13,105,Mango Royal,1,Walk in,105,San Antonio
+2026-09-13,90,Mango Royal,2,Walk in,180,Don Galo
+2026-09-13,65,Mango Graham,1,Grab Food,65,Pulang Lupa
+2026-09-13,75,Mango Mix,1,Foodpanda,75,Don Galo
+2026-09-14,55,Mango Juice,2,Foodpanda,110,Don Galo
+2026-09-14,55,Mango Plain,2,Walk in,110,Pulang Lupa
+2026-09-14,65,Mango Graham,1,Walk in,65,San Antonio
+2026-09-14,90,Mango Strawberry,2,Foodpanda,180,San Antonio
+2026-09-14,55,Mango Plain,1,Walk in,55,Pulang Lupa
+2026-09-14,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-09-14,65,Mango Graham,3,Walk in,195,San Antonio
+2026-09-15,90,Mango Strawberry,2,Walk in,180,San Antonio
+2026-09-15,55,Mango Plain,1,Grab Food,55,Pulang Lupa
+2026-09-15,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-09-15,105,Mango Royal,1,Walk in,105,San Antonio
+2026-09-15,75,Mango Graham,1,Walk in,75,Pulang Lupa
+2026-09-15,65,Mango Oreo,3,Foodpanda,195,Pulang Lupa
+2026-09-15,55,Mango Plain,1,Foodpanda,55,Don Galo
+2026-09-16,65,Mango Plain,2,Walk in,130,Don Galo
+2026-09-16,55,Mango Plain,1,Walk in,55,San Antonio
+2026-09-16,90,Mango Choco Chips,2,Walk in,180,San Antonio
+2026-09-16,65,Mango Graham,1,Grab Food,65,Pulang Lupa
+2026-09-16,65,Mango Graham,1,Walk in,65,San Antonio
+2026-09-16,75,Mango Mix,1,Walk in,75,Don Galo
+2026-09-17,65,Mango Oreo,2,Foodpanda,130,San Antonio
+2026-09-17,75,Mango Graham,3,Grab Food,225,Pulang Lupa
+2026-09-17,65,Mango Plain,2,Walk in,130,Don Galo
+2026-09-17,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-09-17,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-09-17,65,Mango Graham,2,Walk in,130,Don Galo
+2026-09-17,90,Mango Banana,1,Grab Food,90,San Antonio
+2026-09-17,65,Mango Graham,1,Walk in,65,San Antonio
+2026-09-18,75,Mango Graham,2,Walk in,150,Don Galo
+2026-09-18,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-09-18,75,Mango Mix,4,Walk in,300,Don Galo
+2026-09-18,65,Mango Juice,1,Foodpanda,65,San Antonio
+2026-09-18,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-09-18,90,Mango Choco Chips,2,Walk in,180,San Antonio
+2026-09-18,105,Mango Royal,1,Walk in,105,San Antonio
+2026-09-18,65,Mango Oreo,3,Walk in,195,San Antonio
+2026-09-18,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-09-18,65,Mango Oreo,1,Walk in,65,San Antonio
+2026-09-19,65,Mango Mix,1,Grab Food,65,San Antonio
+2026-09-19,65,Mango Oreo,1,Foodpanda,65,San Antonio
+2026-09-19,65,Mango Graham,2,Grab Food,130,Don Galo
+2026-09-19,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-09-19,90,Mango Choco Chips,3,Grab Food,270,San Antonio
+2026-09-19,90,Mango Strawberry,3,Grab Food,270,Pulang Lupa
+2026-09-19,90,Mango Choco Chips,1,Foodpanda,90,Pulang Lupa
+2026-09-19,65,Mango Graham,2,Foodpanda,130,Don Galo
+2026-09-19,90,Mango Cheesecake,4,Grab Food,360,Don Galo
+2026-09-19,90,Mango Choco Chips,3,Foodpanda,270,Don Galo
+2026-09-19,65,Mango Juice,1,Walk in,65,San Antonio
+2026-09-20,65,Mango Oreo,1,Foodpanda,65,San Antonio
+2026-09-20,75,Mango Graham,1,Walk in,75,San Antonio
+2026-09-20,55,Mango Plain,4,Walk in,220,Pulang Lupa
+2026-09-20,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-09-20,90,Mango Choco Chips,4,Foodpanda,360,Pulang Lupa
+2026-09-20,75,Mango Mix,2,Walk in,150,San Antonio
+2026-09-20,90,Mango Strawberry,1,Foodpanda,90,Don Galo
+2026-09-20,55,Mango Juice,1,Walk in,55,Don Galo
+2026-09-20,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-09-20,65,Mango Mix,2,Walk in,130,San Antonio
+2026-09-20,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-09-21,55,Mango Plain,2,Walk in,110,San Antonio
+2026-09-21,55,Mango Plain,1,Walk in,55,Don Galo
+2026-09-21,90,Mango Royal,3,Foodpanda,270,Pulang Lupa
+2026-09-21,90,Mango Banana,1,Walk in,90,Pulang Lupa
+2026-09-21,75,Mango Oreo,1,Foodpanda,75,Pulang Lupa
+2026-09-21,75,Mango Mix,1,Foodpanda,75,Don Galo
+2026-09-21,65,Mango Oreo,1,Grab Food,65,Pulang Lupa
+2026-09-22,75,Mango Oreo,2,Grab Food,150,Pulang Lupa
+2026-09-22,90,Mango Strawberry,1,Grab Food,90,San Antonio
+2026-09-22,90,Mango Strawberry,1,Grab Food,90,Don Galo
+2026-09-22,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-09-22,90,Mango Cheesecake,2,Walk in,180,Pulang Lupa
+2026-09-22,75,Mango Mix,1,Grab Food,75,Don Galo
+2026-09-22,55,Mango Juice,4,Foodpanda,220,Pulang Lupa
+2026-09-22,65,Mango Plain,1,Walk in,65,Pulang Lupa
+2026-09-23,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-09-23,55,Mango Juice,1,Walk in,55,Don Galo
+2026-09-23,65,Mango Graham,2,Walk in,130,San Antonio
+2026-09-23,90,Mango Cheesecake,2,Foodpanda,180,Don Galo
+2026-09-23,55,Mango Juice,1,Walk in,55,Don Galo
+2026-09-23,90,Mango Banana,2,Grab Food,180,San Antonio
+2026-09-24,65,Mango Graham,1,Walk in,65,Don Galo
+2026-09-24,65,Mango Oreo,2,Foodpanda,130,Pulang Lupa
+2026-09-24,65,Mango Juice,1,Walk in,65,Pulang Lupa
+2026-09-24,65,Mango Graham,1,Walk in,65,Don Galo
+2026-09-24,55,Mango Plain,1,Grab Food,55,San Antonio
+2026-09-24,90,Mango Cheesecake,1,Foodpanda,90,Pulang Lupa
+2026-09-24,55,Mango Plain,1,Grab Food,55,Don Galo
+2026-09-25,75,Mango Graham,2,Walk in,150,Don Galo
+2026-09-25,75,Mango Oreo,1,Walk in,75,Pulang Lupa
+2026-09-25,90,Mango Choco Chips,1,Foodpanda,90,San Antonio
+2026-09-25,90,Mango Choco Chips,2,Walk in,180,Pulang Lupa
+2026-09-25,105,Mango Royal,1,Walk in,105,San Antonio
+2026-09-25,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-09-25,65,Mango Graham,2,Walk in,130,Don Galo
+2026-09-25,90,Mango Choco Chips,1,Grab Food,90,San Antonio
+2026-09-25,65,Mango Mix,1,Walk in,65,Don Galo
+2026-09-26,75,Mango Oreo,2,Foodpanda,150,Don Galo
+2026-09-26,75,Mango Oreo,1,Walk in,75,Don Galo
+2026-09-26,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-09-26,65,Mango Oreo,3,Walk in,195,San Antonio
+2026-09-26,90,Mango Cheesecake,2,Foodpanda,180,San Antonio
+2026-09-26,65,Mango Mix,2,Walk in,130,San Antonio
+2026-09-26,65,Mango Plain,1,Grab Food,65,Don Galo
+2026-09-26,90,Mango Strawberry,1,Grab Food,90,San Antonio
+2026-09-26,55,Mango Plain,2,Walk in,110,San Antonio
+2026-09-27,105,Mango Royal,1,Walk in,105,Pulang Lupa
+2026-09-27,90,Mango Strawberry,1,Grab Food,90,Don Galo
+2026-09-27,105,Mango Royal,1,Walk in,105,Don Galo
+2026-09-27,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-09-27,90,Mango Royal,1,Walk in,90,San Antonio
+2026-09-27,65,Mango Graham,1,Walk in,65,Don Galo
+2026-09-27,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-09-27,90,Mango Choco Chips,1,Walk in,90,Don Galo
+2026-09-27,75,Mango Graham,1,Walk in,75,Pulang Lupa
+2026-09-27,75,Mango Graham,1,Grab Food,75,Pulang Lupa
+2026-09-28,90,Mango Banana,2,Walk in,180,Pulang Lupa
+2026-09-28,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-09-28,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-09-28,55,Mango Juice,1,Walk in,55,San Antonio
+2026-09-28,65,Mango Oreo,2,Walk in,130,San Antonio
+2026-09-28,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-09-28,65,Mango Graham,2,Foodpanda,130,Pulang Lupa
+2026-09-28,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-09-29,75,Mango Graham,2,Walk in,150,Don Galo
+2026-09-29,65,Mango Graham,3,Foodpanda,195,Pulang Lupa
+2026-09-29,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-09-29,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-09-29,65,Mango Graham,1,Walk in,65,Don Galo
+2026-09-29,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-09-30,65,Mango Graham,2,Grab Food,130,San Antonio
+2026-09-30,55,Mango Juice,1,Grab Food,55,Don Galo
+2026-09-30,65,Mango Graham,2,Walk in,130,Don Galo
+2026-09-30,65,Mango Plain,1,Walk in,65,Don Galo
+2026-09-30,75,Mango Mix,1,Grab Food,75,San Antonio
+2026-09-30,55,Mango Juice,2,Walk in,110,Pulang Lupa
+2026-10-01,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-10-01,65,Mango Mix,3,Walk in,195,Don Galo
+2026-10-01,65,Mango Oreo,3,Walk in,195,San Antonio
+2026-10-01,65,Mango Mix,2,Grab Food,130,San Antonio
+2026-10-01,75,Mango Graham,2,Walk in,150,Pulang Lupa
+2026-10-01,65,Mango Juice,2,Foodpanda,130,San Antonio
+2026-10-02,90,Mango Banana,1,Walk in,90,Don Galo
+2026-10-02,55,Mango Plain,2,Grab Food,110,Don Galo
+2026-10-02,65,Mango Plain,1,Foodpanda,65,San Antonio
+2026-10-02,65,Mango Plain,1,Grab Food,65,Pulang Lupa
+2026-10-02,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-10-02,90,Mango Choco Chips,1,Grab Food,90,San Antonio
+2026-10-02,75,Mango Oreo,1,Walk in,75,Don Galo
+2026-10-02,75,Mango Graham,3,Walk in,225,San Antonio
+2026-10-03,75,Mango Mix,1,Foodpanda,75,Pulang Lupa
+2026-10-03,65,Mango Oreo,1,Walk in,65,San Antonio
+2026-10-03,90,Mango Royal,1,Foodpanda,90,San Antonio
+2026-10-03,90,Mango Strawberry,4,Foodpanda,360,San Antonio
+2026-10-03,65,Mango Oreo,3,Walk in,195,Don Galo
+2026-10-03,90,Mango Royal,1,Foodpanda,90,Don Galo
+2026-10-03,90,Mango Royal,2,Grab Food,180,Don Galo
+2026-10-03,90,Mango Choco Chips,1,Walk in,90,Don Galo
+2026-10-03,65,Mango Mix,1,Walk in,65,Pulang Lupa
+2026-10-04,55,Mango Plain,4,Foodpanda,220,Pulang Lupa
+2026-10-04,65,Mango Mix,1,Grab Food,65,Don Galo
+2026-10-04,90,Mango Royal,1,Walk in,90,San Antonio
+2026-10-04,90,Mango Royal,1,Foodpanda,90,Don Galo
+2026-10-04,65,Mango Graham,1,Walk in,65,San Antonio
+2026-10-04,55,Mango Juice,1,Foodpanda,55,San Antonio
+2026-10-04,75,Mango Graham,1,Walk in,75,Don Galo
+2026-10-04,75,Mango Graham,1,Grab Food,75,Don Galo
+2026-10-05,90,Mango Choco Chips,2,Walk in,180,San Antonio
+2026-10-05,65,Mango Plain,1,Foodpanda,65,San Antonio
+2026-10-05,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-10-05,105,Mango Royal,1,Walk in,105,Don Galo
+2026-10-05,90,Mango Cheesecake,3,Walk in,270,Don Galo
+2026-10-05,65,Mango Juice,1,Walk in,65,Don Galo
+2026-10-06,65,Mango Graham,1,Foodpanda,65,Pulang Lupa
+2026-10-06,90,Mango Royal,2,Foodpanda,180,San Antonio
+2026-10-06,90,Mango Cheesecake,4,Walk in,360,Pulang Lupa
+2026-10-06,75,Mango Graham,2,Foodpanda,150,Pulang Lupa
+2026-10-06,90,Mango Strawberry,4,Grab Food,360,San Antonio
+2026-10-06,65,Mango Juice,1,Walk in,65,Pulang Lupa
+2026-10-06,65,Mango Oreo,1,Foodpanda,65,Don Galo
+2026-10-06,90,Mango Banana,2,Walk in,180,San Antonio
+2026-10-07,75,Mango Oreo,3,Walk in,225,Don Galo
+2026-10-07,65,Mango Juice,1,Walk in,65,Don Galo
+2026-10-07,65,Mango Graham,3,Foodpanda,195,Pulang Lupa
+2026-10-07,90,Mango Royal,1,Walk in,90,San Antonio
+2026-10-07,90,Mango Cheesecake,3,Grab Food,270,Don Galo
+2026-10-07,90,Mango Choco Chips,1,Foodpanda,90,Pulang Lupa
+2026-10-07,75,Mango Oreo,1,Walk in,75,Pulang Lupa
+2026-10-08,75,Mango Graham,1,Walk in,75,Pulang Lupa
+2026-10-08,90,Mango Banana,4,Grab Food,360,Don Galo
+2026-10-08,90,Mango Cheesecake,1,Walk in,90,Don Galo
+2026-10-08,65,Mango Plain,2,Grab Food,130,San Antonio
+2026-10-08,65,Mango Oreo,2,Foodpanda,130,Don Galo
+2026-10-08,65,Mango Mix,1,Walk in,65,Pulang Lupa
+2026-10-08,55,Mango Juice,2,Foodpanda,110,Don Galo
+2026-10-09,65,Mango Oreo,2,Walk in,130,Don Galo
+2026-10-09,90,Mango Strawberry,2,Walk in,180,San Antonio
+2026-10-09,90,Mango Banana,2,Walk in,180,Pulang Lupa
+2026-10-09,75,Mango Graham,1,Walk in,75,Pulang Lupa
+2026-10-09,75,Mango Graham,2,Walk in,150,Pulang Lupa
+2026-10-09,90,Mango Royal,1,Walk in,90,Don Galo
+2026-10-09,105,Mango Royal,1,Foodpanda,105,Pulang Lupa
+2026-10-09,65,Mango Graham,1,Walk in,65,San Antonio
+2026-10-10,90,Mango Banana,1,Walk in,90,Pulang Lupa
+2026-10-10,90,Mango Choco Chips,2,Grab Food,180,Pulang Lupa
+2026-10-10,65,Mango Mix,1,Walk in,65,San Antonio
+2026-10-10,75,Mango Graham,1,Walk in,75,San Antonio
+2026-10-10,65,Mango Mix,1,Foodpanda,65,Don Galo
+2026-10-10,75,Mango Mix,2,Foodpanda,150,Don Galo
+2026-10-10,90,Mango Royal,3,Walk in,270,Pulang Lupa
+2026-10-10,75,Mango Graham,1,Walk in,75,Don Galo
+2026-10-11,75,Mango Oreo,3,Foodpanda,225,San Antonio
+2026-10-11,65,Mango Mix,4,Grab Food,260,Pulang Lupa
+2026-10-11,90,Mango Royal,1,Grab Food,90,San Antonio
+2026-10-11,90,Mango Cheesecake,3,Grab Food,270,Pulang Lupa
+2026-10-11,65,Mango Graham,3,Foodpanda,195,San Antonio
+2026-10-11,55,Mango Juice,4,Walk in,220,San Antonio
+2026-10-11,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-10-11,65,Mango Juice,2,Walk in,130,San Antonio
+2026-10-11,90,Mango Strawberry,1,Grab Food,90,San Antonio
+2026-10-11,90,Mango Choco Chips,1,Foodpanda,90,Don Galo
+2026-10-12,75,Mango Oreo,1,Walk in,75,Don Galo
+2026-10-12,90,Mango Choco Chips,1,Foodpanda,90,Pulang Lupa
+2026-10-12,65,Mango Graham,3,Walk in,195,Don Galo
+2026-10-12,90,Mango Strawberry,2,Walk in,180,Pulang Lupa
+2026-10-12,75,Mango Oreo,2,Walk in,150,Don Galo
+2026-10-12,75,Mango Mix,1,Foodpanda,75,Pulang Lupa
+2026-10-12,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-10-12,65,Mango Mix,2,Walk in,130,San Antonio
+2026-10-13,75,Mango Oreo,1,Foodpanda,75,Don Galo
+2026-10-13,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-10-13,90,Mango Banana,2,Foodpanda,180,Don Galo
+2026-10-13,90,Mango Cheesecake,1,Walk in,90,Don Galo
+2026-10-13,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-10-13,90,Mango Royal,1,Walk in,90,Pulang Lupa
+2026-10-14,90,Mango Cheesecake,2,Foodpanda,180,Don Galo
+2026-10-14,75,Mango Oreo,4,Walk in,300,San Antonio
+2026-10-14,65,Mango Plain,2,Walk in,130,San Antonio
+2026-10-14,65,Mango Plain,1,Walk in,65,Pulang Lupa
+2026-10-14,75,Mango Graham,3,Foodpanda,225,Pulang Lupa
+2026-10-14,65,Mango Oreo,3,Grab Food,195,San Antonio
+2026-10-14,90,Mango Cheesecake,2,Foodpanda,180,Pulang Lupa
+2026-10-14,90,Mango Strawberry,1,Grab Food,90,Pulang Lupa
+2026-10-15,75,Mango Graham,2,Grab Food,150,Don Galo
+2026-10-15,75,Mango Oreo,1,Walk in,75,Don Galo
+2026-10-15,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-10-15,55,Mango Plain,1,Walk in,55,Don Galo
+2026-10-15,65,Mango Graham,2,Walk in,130,Don Galo
+2026-10-15,90,Mango Strawberry,3,Walk in,270,Don Galo
+2026-10-15,65,Mango Graham,1,Walk in,65,San Antonio
+2026-10-16,90,Mango Cheesecake,1,Foodpanda,90,Pulang Lupa
+2026-10-16,65,Mango Oreo,4,Foodpanda,260,Don Galo
+2026-10-16,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-10-16,105,Mango Royal,4,Walk in,420,Pulang Lupa
+2026-10-16,65,Mango Graham,1,Walk in,65,Don Galo
+2026-10-16,105,Mango Royal,1,Walk in,105,Don Galo
+2026-10-16,90,Mango Cheesecake,2,Walk in,180,Don Galo
+2026-10-16,55,Mango Juice,1,Walk in,55,San Antonio
+2026-10-17,90,Mango Choco Chips,1,Walk in,90,Don Galo
+2026-10-17,90,Mango Choco Chips,2,Grab Food,180,Don Galo
+2026-10-17,55,Mango Juice,1,Walk in,55,Pulang Lupa
+2026-10-17,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-10-17,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-10-17,90,Mango Royal,3,Walk in,270,Don Galo
+2026-10-17,75,Mango Oreo,4,Grab Food,300,San Antonio
+2026-10-17,65,Mango Oreo,1,Foodpanda,65,Don Galo
+2026-10-17,65,Mango Graham,3,Walk in,195,Pulang Lupa
+2026-10-17,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-10-18,75,Mango Oreo,2,Foodpanda,150,Don Galo
+2026-10-18,75,Mango Mix,1,Walk in,75,San Antonio
+2026-10-18,75,Mango Oreo,3,Walk in,225,San Antonio
+2026-10-18,90,Mango Royal,1,Grab Food,90,Don Galo
+2026-10-18,65,Mango Oreo,2,Walk in,130,Pulang Lupa
+2026-10-18,90,Mango Banana,3,Walk in,270,San Antonio
+2026-10-18,90,Mango Royal,1,Walk in,90,Pulang Lupa
+2026-10-18,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-10-18,65,Mango Graham,4,Walk in,260,San Antonio
+2026-10-18,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-10-18,75,Mango Mix,1,Walk in,75,Don Galo
+2026-10-19,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-10-19,75,Mango Oreo,2,Foodpanda,150,San Antonio
+2026-10-19,65,Mango Mix,2,Foodpanda,130,Don Galo
+2026-10-19,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-10-19,105,Mango Royal,2,Grab Food,210,Pulang Lupa
+2026-10-19,105,Mango Royal,2,Walk in,210,San Antonio
+2026-10-19,90,Mango Cheesecake,1,Walk in,90,Don Galo
+2026-10-20,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-10-20,90,Mango Cheesecake,1,Grab Food,90,San Antonio
+2026-10-20,90,Mango Banana,2,Walk in,180,Don Galo
+2026-10-20,75,Mango Oreo,2,Walk in,150,Don Galo
+2026-10-20,90,Mango Choco Chips,2,Walk in,180,San Antonio
+2026-10-20,65,Mango Graham,1,Walk in,65,Don Galo
+2026-10-20,90,Mango Banana,1,Foodpanda,90,Don Galo
+2026-10-20,75,Mango Mix,1,Walk in,75,San Antonio
+2026-10-21,75,Mango Oreo,4,Walk in,300,San Antonio
+2026-10-21,65,Mango Juice,3,Walk in,195,Don Galo
+2026-10-21,90,Mango Royal,1,Grab Food,90,Don Galo
+2026-10-21,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-10-21,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-10-21,65,Mango Graham,2,Walk in,130,Don Galo
+2026-10-21,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-10-21,65,Mango Mix,1,Walk in,65,San Antonio
+2026-10-22,90,Mango Royal,3,Walk in,270,Pulang Lupa
+2026-10-22,105,Mango Royal,2,Walk in,210,Pulang Lupa
+2026-10-22,65,Mango Plain,4,Foodpanda,260,Pulang Lupa
+2026-10-22,65,Mango Plain,1,Foodpanda,65,San Antonio
+2026-10-22,75,Mango Mix,1,Walk in,75,San Antonio
+2026-10-22,65,Mango Oreo,2,Walk in,130,Pulang Lupa
+2026-10-22,65,Mango Plain,4,Walk in,260,San Antonio
+2026-10-23,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-10-23,65,Mango Plain,1,Walk in,65,Pulang Lupa
+2026-10-23,65,Mango Mix,1,Walk in,65,San Antonio
+2026-10-23,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-10-23,75,Mango Mix,2,Foodpanda,150,Don Galo
+2026-10-23,55,Mango Juice,2,Grab Food,110,San Antonio
+2026-10-23,65,Mango Mix,1,Foodpanda,65,San Antonio
+2026-10-23,90,Mango Royal,2,Foodpanda,180,Pulang Lupa
+2026-10-24,75,Mango Mix,2,Foodpanda,150,Don Galo
+2026-10-24,65,Mango Plain,1,Foodpanda,65,Pulang Lupa
+2026-10-24,55,Mango Juice,1,Walk in,55,San Antonio
+2026-10-24,90,Mango Cheesecake,1,Grab Food,90,Don Galo
+2026-10-24,65,Mango Graham,2,Walk in,130,Don Galo
+2026-10-24,65,Mango Mix,1,Walk in,65,San Antonio
+2026-10-24,65,Mango Plain,1,Foodpanda,65,San Antonio
+2026-10-24,65,Mango Plain,1,Foodpanda,65,Don Galo
+2026-10-24,65,Mango Oreo,1,Grab Food,65,Pulang Lupa
+2026-10-25,105,Mango Royal,1,Walk in,105,Pulang Lupa
+2026-10-25,65,Mango Graham,2,Walk in,130,San Antonio
+2026-10-25,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-10-25,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-10-25,65,Mango Juice,2,Walk in,130,Don Galo
+2026-10-25,55,Mango Plain,1,Foodpanda,55,Don Galo
+2026-10-25,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-10-25,55,Mango Plain,2,Grab Food,110,San Antonio
+2026-10-25,65,Mango Oreo,1,Walk in,65,San Antonio
+2026-10-25,55,Mango Plain,1,Grab Food,55,San Antonio
+2026-10-25,55,Mango Plain,1,Walk in,55,Don Galo
+2026-10-26,65,Mango Graham,1,Walk in,65,Don Galo
+2026-10-26,90,Mango Choco Chips,1,Foodpanda,90,Don Galo
+2026-10-26,55,Mango Plain,1,Walk in,55,San Antonio
+2026-10-26,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-10-26,90,Mango Choco Chips,1,Grab Food,90,San Antonio
+2026-10-26,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-10-26,90,Mango Royal,2,Walk in,180,Pulang Lupa
+2026-10-27,90,Mango Royal,1,Walk in,90,Pulang Lupa
+2026-10-27,65,Mango Plain,1,Walk in,65,San Antonio
+2026-10-27,55,Mango Plain,2,Grab Food,110,San Antonio
+2026-10-27,90,Mango Choco Chips,1,Grab Food,90,Pulang Lupa
+2026-10-27,65,Mango Oreo,1,Grab Food,65,Don Galo
+2026-10-27,75,Mango Mix,1,Grab Food,75,Pulang Lupa
+2026-10-27,90,Mango Banana,1,Grab Food,90,San Antonio
+2026-10-27,65,Mango Oreo,2,Walk in,130,Don Galo
+2026-10-28,65,Mango Oreo,2,Walk in,130,Don Galo
+2026-10-28,90,Mango Royal,4,Grab Food,360,Don Galo
+2026-10-28,90,Mango Cheesecake,1,Walk in,90,Don Galo
+2026-10-28,90,Mango Banana,4,Walk in,360,San Antonio
+2026-10-28,65,Mango Mix,1,Walk in,65,Don Galo
+2026-10-28,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-10-28,65,Mango Mix,1,Walk in,65,San Antonio
+2026-10-28,65,Mango Oreo,4,Walk in,260,Don Galo
+2026-10-29,65,Mango Graham,2,Walk in,130,Pulang Lupa
+2026-10-29,90,Mango Choco Chips,2,Walk in,180,Don Galo
+2026-10-29,65,Mango Oreo,4,Walk in,260,San Antonio
+2026-10-29,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-10-29,65,Mango Mix,1,Walk in,65,Don Galo
+2026-10-29,65,Mango Graham,1,Walk in,65,San Antonio
+2026-10-30,65,Mango Graham,1,Foodpanda,65,Pulang Lupa
+2026-10-30,90,Mango Cheesecake,3,Walk in,270,Pulang Lupa
+2026-10-30,105,Mango Royal,1,Walk in,105,Don Galo
+2026-10-30,55,Mango Juice,1,Grab Food,55,Pulang Lupa
+2026-10-30,65,Mango Oreo,2,Walk in,130,Don Galo
+2026-10-30,90,Mango Cheesecake,3,Walk in,270,Don Galo
+2026-10-30,90,Mango Strawberry,2,Walk in,180,Don Galo
+2026-10-30,55,Mango Plain,4,Walk in,220,Don Galo
+2026-10-30,90,Mango Banana,1,Foodpanda,90,Pulang Lupa
+2026-10-30,65,Mango Oreo,2,Walk in,130,Pulang Lupa
+2026-10-30,65,Mango Plain,1,Grab Food,65,San Antonio
+2026-10-31,65,Mango Plain,3,Walk in,195,Pulang Lupa
+2026-10-31,55,Mango Plain,1,Walk in,55,Pulang Lupa
+2026-10-31,65,Mango Juice,2,Grab Food,130,Pulang Lupa
+2026-10-31,55,Mango Juice,1,Walk in,55,Pulang Lupa
+2026-10-31,65,Mango Graham,2,Walk in,130,Don Galo
+2026-10-31,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-10-31,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-10-31,90,Mango Cheesecake,3,Foodpanda,270,Don Galo
+2026-10-31,65,Mango Plain,3,Walk in,195,Pulang Lupa
+2026-10-31,75,Mango Oreo,2,Walk in,150,Pulang Lupa
+2026-11-01,65,Mango Graham,1,Walk in,65,Don Galo
+2026-11-01,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-11-01,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-11-01,55,Mango Juice,1,Grab Food,55,San Antonio
+2026-11-01,65,Mango Mix,1,Foodpanda,65,Don Galo
+2026-11-01,90,Mango Royal,4,Walk in,360,San Antonio
+2026-11-01,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-11-01,65,Mango Graham,2,Walk in,130,Don Galo
+2026-11-01,65,Mango Graham,1,Foodpanda,65,Don Galo
+2026-11-01,90,Mango Royal,4,Foodpanda,360,San Antonio
+2026-11-02,90,Mango Royal,1,Walk in,90,Pulang Lupa
+2026-11-02,90,Mango Banana,1,Walk in,90,Don Galo
+2026-11-02,65,Mango Graham,1,Foodpanda,65,San Antonio
+2026-11-02,90,Mango Strawberry,2,Foodpanda,180,Don Galo
+2026-11-02,65,Mango Graham,4,Walk in,260,Don Galo
+2026-11-02,75,Mango Graham,1,Walk in,75,Don Galo
+2026-11-02,65,Mango Oreo,3,Walk in,195,San Antonio
+2026-11-03,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-11-03,90,Mango Banana,2,Walk in,180,Don Galo
+2026-11-03,65,Mango Oreo,2,Foodpanda,130,Don Galo
+2026-11-03,90,Mango Strawberry,1,Grab Food,90,Pulang Lupa
+2026-11-03,75,Mango Oreo,1,Walk in,75,Pulang Lupa
+2026-11-03,55,Mango Juice,2,Grab Food,110,San Antonio
+2026-11-03,65,Mango Graham,1,Foodpanda,65,Don Galo
+2026-11-03,75,Mango Oreo,3,Walk in,225,Pulang Lupa
+2026-11-04,90,Mango Choco Chips,3,Walk in,270,San Antonio
+2026-11-04,90,Mango Cheesecake,2,Walk in,180,Don Galo
+2026-11-04,105,Mango Royal,4,Grab Food,420,San Antonio
+2026-11-04,90,Mango Royal,1,Walk in,90,San Antonio
+2026-11-04,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-11-04,90,Mango Banana,2,Grab Food,180,San Antonio
+2026-11-04,75,Mango Oreo,2,Walk in,150,San Antonio
+2026-11-05,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-11-05,90,Mango Choco Chips,1,Foodpanda,90,Don Galo
+2026-11-05,65,Mango Oreo,3,Foodpanda,195,Don Galo
+2026-11-05,65,Mango Graham,1,Foodpanda,65,Pulang Lupa
+2026-11-05,75,Mango Graham,2,Walk in,150,Don Galo
+2026-11-05,65,Mango Plain,2,Grab Food,130,Pulang Lupa
+2026-11-05,90,Mango Cheesecake,2,Walk in,180,Don Galo
+2026-11-06,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-11-06,90,Mango Banana,3,Walk in,270,San Antonio
+2026-11-06,65,Mango Oreo,3,Walk in,195,Don Galo
+2026-11-06,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-11-06,90,Mango Royal,1,Grab Food,90,San Antonio
+2026-11-06,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-11-06,65,Mango Graham,1,Foodpanda,65,San Antonio
+2026-11-06,75,Mango Oreo,2,Foodpanda,150,Don Galo
+2026-11-06,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-11-06,55,Mango Plain,2,Grab Food,110,Don Galo
+2026-11-06,75,Mango Graham,1,Walk in,75,Don Galo
+2026-11-07,65,Mango Juice,1,Foodpanda,65,San Antonio
+2026-11-07,55,Mango Juice,1,Walk in,55,Pulang Lupa
+2026-11-07,65,Mango Graham,2,Walk in,130,Don Galo
+2026-11-07,65,Mango Oreo,2,Foodpanda,130,Don Galo
+2026-11-07,65,Mango Graham,4,Walk in,260,Don Galo
+2026-11-07,65,Mango Graham,2,Walk in,130,San Antonio
+2026-11-07,65,Mango Juice,3,Grab Food,195,San Antonio
+2026-11-07,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-11-08,65,Mango Plain,1,Grab Food,65,Don Galo
+2026-11-08,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-11-08,75,Mango Mix,3,Walk in,225,Don Galo
+2026-11-08,65,Mango Mix,1,Walk in,65,San Antonio
+2026-11-08,105,Mango Royal,3,Walk in,315,San Antonio
+2026-11-08,75,Mango Oreo,2,Grab Food,150,San Antonio
+2026-11-08,90,Mango Banana,1,Foodpanda,90,San Antonio
+2026-11-08,75,Mango Graham,1,Walk in,75,San Antonio
+2026-11-08,75,Mango Oreo,1,Grab Food,75,Pulang Lupa
+2026-11-08,75,Mango Oreo,1,Foodpanda,75,San Antonio
+2026-11-09,90,Mango Strawberry,1,Grab Food,90,Pulang Lupa
+2026-11-09,105,Mango Royal,2,Foodpanda,210,Pulang Lupa
+2026-11-09,75,Mango Mix,2,Grab Food,150,San Antonio
+2026-11-09,90,Mango Choco Chips,1,Grab Food,90,Pulang Lupa
+2026-11-09,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-11-09,105,Mango Royal,1,Walk in,105,San Antonio
+2026-11-09,90,Mango Banana,1,Walk in,90,Pulang Lupa
+2026-11-10,90,Mango Royal,4,Foodpanda,360,Don Galo
+2026-11-10,65,Mango Graham,3,Walk in,195,Don Galo
+2026-11-10,105,Mango Royal,1,Walk in,105,Pulang Lupa
+2026-11-10,75,Mango Graham,2,Walk in,150,San Antonio
+2026-11-10,65,Mango Graham,3,Walk in,195,Don Galo
+2026-11-10,90,Mango Cheesecake,1,Foodpanda,90,Pulang Lupa
+2026-11-10,75,Mango Graham,1,Walk in,75,Don Galo
+2026-11-11,75,Mango Graham,1,Foodpanda,75,Don Galo
+2026-11-11,75,Mango Graham,2,Walk in,150,Pulang Lupa
+2026-11-11,75,Mango Oreo,1,Foodpanda,75,Pulang Lupa
+2026-11-11,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-11-11,65,Mango Graham,1,Walk in,65,San Antonio
+2026-11-11,75,Mango Graham,3,Walk in,225,Don Galo
+2026-11-12,65,Mango Plain,1,Foodpanda,65,Don Galo
+2026-11-12,75,Mango Mix,3,Walk in,225,San Antonio
+2026-11-12,105,Mango Royal,2,Walk in,210,San Antonio
+2026-11-12,65,Mango Mix,1,Foodpanda,65,Don Galo
+2026-11-12,65,Mango Oreo,3,Walk in,195,San Antonio
+2026-11-12,65,Mango Graham,1,Walk in,65,Don Galo
+2026-11-12,90,Mango Cheesecake,4,Foodpanda,360,Don Galo
+2026-11-12,90,Mango Choco Chips,2,Grab Food,180,Don Galo
+2026-11-13,65,Mango Oreo,1,Foodpanda,65,San Antonio
+2026-11-13,90,Mango Banana,2,Foodpanda,180,Don Galo
+2026-11-13,75,Mango Oreo,1,Foodpanda,75,Don Galo
+2026-11-13,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-11-13,65,Mango Oreo,1,Walk in,65,Don Galo
+2026-11-13,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-11-13,75,Mango Graham,2,Walk in,150,Pulang Lupa
+2026-11-13,65,Mango Mix,2,Walk in,130,Pulang Lupa
+2026-11-13,65,Mango Oreo,2,Walk in,130,San Antonio
+2026-11-13,55,Mango Juice,1,Grab Food,55,San Antonio
+2026-11-13,75,Mango Oreo,1,Walk in,75,Pulang Lupa
+2026-11-14,90,Mango Strawberry,2,Grab Food,180,Pulang Lupa
+2026-11-14,90,Mango Royal,3,Walk in,270,Don Galo
+2026-11-14,65,Mango Juice,1,Walk in,65,San Antonio
+2026-11-14,65,Mango Mix,1,Walk in,65,San Antonio
+2026-11-14,105,Mango Royal,1,Foodpanda,105,Don Galo
+2026-11-14,65,Mango Graham,1,Walk in,65,Don Galo
+2026-11-14,55,Mango Juice,1,Walk in,55,Don Galo
+2026-11-14,65,Mango Plain,1,Walk in,65,Don Galo
+2026-11-14,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-11-14,75,Mango Oreo,3,Walk in,225,San Antonio
+2026-11-15,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-11-15,65,Mango Graham,1,Grab Food,65,Pulang Lupa
+2026-11-15,90,Mango Choco Chips,4,Walk in,360,Pulang Lupa
+2026-11-15,75,Mango Mix,1,Walk in,75,Pulang Lupa
+2026-11-15,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-11-15,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-11-15,75,Mango Graham,1,Grab Food,75,San Antonio
+2026-11-15,75,Mango Oreo,1,Foodpanda,75,Don Galo
+2026-11-15,65,Mango Graham,2,Walk in,130,Don Galo
+2026-11-15,65,Mango Plain,1,Walk in,65,San Antonio
+2026-11-15,90,Mango Choco Chips,3,Walk in,270,Don Galo
+2026-11-16,90,Mango Strawberry,3,Walk in,270,San Antonio
+2026-11-16,65,Mango Mix,1,Foodpanda,65,San Antonio
+2026-11-16,65,Mango Oreo,2,Walk in,130,Don Galo
+2026-11-16,90,Mango Cheesecake,2,Grab Food,180,Don Galo
+2026-11-16,90,Mango Strawberry,1,Walk in,90,Don Galo
+2026-11-16,90,Mango Cheesecake,1,Foodpanda,90,San Antonio
+2026-11-17,90,Mango Cheesecake,1,Foodpanda,90,Don Galo
+2026-11-17,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-11-17,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-11-17,105,Mango Royal,1,Foodpanda,105,Pulang Lupa
+2026-11-17,65,Mango Mix,1,Walk in,65,Pulang Lupa
+2026-11-17,65,Mango Mix,1,Grab Food,65,San Antonio
+2026-11-17,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-11-18,65,Mango Oreo,1,Walk in,65,Pulang Lupa
+2026-11-18,90,Mango Banana,2,Foodpanda,180,Don Galo
+2026-11-18,55,Mango Juice,3,Walk in,165,Pulang Lupa
+2026-11-18,90,Mango Cheesecake,2,Walk in,180,San Antonio
+2026-11-18,65,Mango Juice,1,Walk in,65,Don Galo
+2026-11-18,65,Mango Mix,2,Foodpanda,130,San Antonio
+2026-11-18,90,Mango Royal,4,Walk in,360,Pulang Lupa
+2026-11-18,90,Mango Strawberry,2,Walk in,180,San Antonio
+2026-11-19,90,Mango Banana,1,Foodpanda,90,Don Galo
+2026-11-19,90,Mango Strawberry,3,Grab Food,270,Pulang Lupa
+2026-11-19,65,Mango Graham,3,Grab Food,195,San Antonio
+2026-11-19,55,Mango Plain,4,Walk in,220,Don Galo
+2026-11-19,90,Mango Royal,1,Grab Food,90,Pulang Lupa
+2026-11-19,90,Mango Choco Chips,1,Walk in,90,Pulang Lupa
+2026-11-19,65,Mango Mix,1,Walk in,65,Don Galo
+2026-11-20,65,Mango Juice,2,Walk in,130,San Antonio
+2026-11-20,105,Mango Royal,2,Walk in,210,San Antonio
+2026-11-20,90,Mango Cheesecake,2,Walk in,180,Pulang Lupa
+2026-11-20,55,Mango Juice,1,Walk in,55,San Antonio
+2026-11-20,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-11-20,90,Mango Strawberry,1,Grab Food,90,Don Galo
+2026-11-20,90,Mango Cheesecake,1,Foodpanda,90,Don Galo
+2026-11-20,90,Mango Choco Chips,3,Walk in,270,Don Galo
+2026-11-20,90,Mango Cheesecake,2,Grab Food,180,San Antonio
+2026-11-20,65,Mango Graham,1,Grab Food,65,Pulang Lupa
+2026-11-20,65,Mango Graham,1,Walk in,65,San Antonio
+2026-11-21,105,Mango Royal,1,Foodpanda,105,San Antonio
+2026-11-21,65,Mango Graham,2,Foodpanda,130,Don Galo
+2026-11-21,65,Mango Mix,3,Walk in,195,San Antonio
+2026-11-21,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-11-21,65,Mango Plain,4,Grab Food,260,Don Galo
+2026-11-21,90,Mango Royal,1,Walk in,90,Don Galo
+2026-11-21,65,Mango Plain,1,Walk in,65,San Antonio
+2026-11-21,65,Mango Oreo,1,Walk in,65,San Antonio
+2026-11-21,90,Mango Cheesecake,1,Foodpanda,90,San Antonio
+2026-11-21,90,Mango Banana,1,Grab Food,90,Don Galo
+2026-11-22,65,Mango Graham,1,Walk in,65,San Antonio
+2026-11-22,90,Mango Royal,1,Grab Food,90,San Antonio
+2026-11-22,75,Mango Mix,2,Walk in,150,Don Galo
+2026-11-22,65,Mango Oreo,3,Grab Food,195,Don Galo
+2026-11-22,65,Mango Oreo,1,Foodpanda,65,Pulang Lupa
+2026-11-22,75,Mango Mix,1,Walk in,75,Pulang Lupa
+2026-11-22,90,Mango Strawberry,2,Walk in,180,Pulang Lupa
+2026-11-22,75,Mango Graham,1,Grab Food,75,Don Galo
+2026-11-22,90,Mango Royal,2,Walk in,180,Pulang Lupa
+2026-11-22,90,Mango Cheesecake,3,Walk in,270,San Antonio
+2026-11-22,75,Mango Oreo,1,Walk in,75,San Antonio
+2026-11-23,105,Mango Royal,1,Walk in,105,San Antonio
+2026-11-23,55,Mango Plain,3,Foodpanda,165,Pulang Lupa
+2026-11-23,65,Mango Juice,2,Grab Food,130,Pulang Lupa
+2026-11-23,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-11-23,55,Mango Plain,2,Walk in,110,San Antonio
+2026-11-23,65,Mango Graham,1,Walk in,65,San Antonio
+2026-11-24,65,Mango Graham,2,Walk in,130,San Antonio
+2026-11-24,90,Mango Strawberry,1,Walk in,90,San Antonio
+2026-11-24,55,Mango Juice,3,Foodpanda,165,San Antonio
+2026-11-24,90,Mango Royal,3,Foodpanda,270,San Antonio
+2026-11-24,65,Mango Juice,1,Walk in,65,Don Galo
+2026-11-24,105,Mango Royal,2,Walk in,210,Pulang Lupa
+2026-11-24,55,Mango Plain,1,Walk in,55,Don Galo
+2026-11-25,65,Mango Mix,2,Grab Food,130,Pulang Lupa
+2026-11-25,75,Mango Graham,3,Walk in,225,Don Galo
+2026-11-25,90,Mango Banana,1,Walk in,90,San Antonio
+2026-11-25,65,Mango Oreo,3,Walk in,195,Pulang Lupa
+2026-11-25,90,Mango Banana,3,Foodpanda,270,Pulang Lupa
+2026-11-25,75,Mango Oreo,2,Walk in,150,San Antonio
+2026-11-26,75,Mango Mix,2,Walk in,150,San Antonio
+2026-11-26,90,Mango Choco Chips,1,Walk in,90,Don Galo
+2026-11-26,75,Mango Mix,2,Foodpanda,150,Don Galo
+2026-11-26,65,Mango Oreo,1,Foodpanda,65,Don Galo
+2026-11-26,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-11-26,75,Mango Mix,3,Walk in,225,Don Galo
+2026-11-26,65,Mango Plain,4,Foodpanda,260,Pulang Lupa
+2026-11-27,90,Mango Choco Chips,1,Walk in,90,San Antonio
+2026-11-27,90,Mango Strawberry,2,Walk in,180,Don Galo
+2026-11-27,90,Mango Royal,1,Foodpanda,90,Pulang Lupa
+2026-11-27,65,Mango Graham,1,Foodpanda,65,San Antonio
+2026-11-27,90,Mango Choco Chips,4,Walk in,360,San Antonio
+2026-11-27,90,Mango Strawberry,2,Grab Food,180,Pulang Lupa
+2026-11-27,105,Mango Royal,1,Walk in,105,Pulang Lupa
+2026-11-27,105,Mango Royal,1,Walk in,105,San Antonio
+2026-11-27,90,Mango Banana,2,Walk in,180,Don Galo
+2026-11-27,65,Mango Plain,2,Walk in,130,San Antonio
+2026-11-27,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-11-28,90,Mango Strawberry,1,Grab Food,90,Don Galo
+2026-11-28,90,Mango Royal,3,Foodpanda,270,San Antonio
+2026-11-28,65,Mango Graham,1,Walk in,65,San Antonio
+2026-11-28,90,Mango Choco Chips,1,Grab Food,90,Pulang Lupa
+2026-11-28,75,Mango Graham,1,Walk in,75,Don Galo
+2026-11-28,65,Mango Mix,3,Walk in,195,Pulang Lupa
+2026-11-28,65,Mango Graham,1,Grab Food,65,San Antonio
+2026-11-28,90,Mango Cheesecake,1,Walk in,90,San Antonio
+2026-11-28,90,Mango Royal,1,Grab Food,90,Pulang Lupa
+2026-11-28,105,Mango Royal,2,Foodpanda,210,Don Galo
+2026-11-29,65,Mango Graham,2,Grab Food,130,Don Galo
+2026-11-29,90,Mango Royal,1,Walk in,90,Don Galo
+2026-11-29,90,Mango Cheesecake,1,Walk in,90,Don Galo
+2026-11-29,65,Mango Graham,2,Walk in,130,Don Galo
+2026-11-29,90,Mango Cheesecake,1,Walk in,90,Pulang Lupa
+2026-11-29,90,Mango Cheesecake,2,Foodpanda,180,Don Galo
+2026-11-29,90,Mango Royal,1,Foodpanda,90,Pulang Lupa
+2026-11-29,90,Mango Cheesecake,1,Foodpanda,90,Don Galo
+2026-11-30,90,Mango Strawberry,1,Walk in,90,Pulang Lupa
+2026-11-30,65,Mango Graham,1,Walk in,65,Pulang Lupa
+2026-11-30,75,Mango Oreo,1,Grab Food,75,Pulang Lupa
+2026-11-30,90,Mango Choco Chips,3,Walk in,270,Pulang Lupa
+2026-11-30,75,Mango Graham,1,Foodpanda,75,Pulang Lupa
+2026-11-30,65,Mango Oreo,2,Walk in,130,Don Galo
